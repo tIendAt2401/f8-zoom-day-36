@@ -1,0 +1,18 @@
+.adminRoot {
+  min-height: 100dvh;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  background: linear-gradient(180deg, #e9ecd7 0%, #f7f7f7 140%);
+  @media (max-width: 960px) {
+    grid-template-columns: 1fr;
+  }
+}
+.sidebarArea {
+  border-right: 1px solid var(--muted);
+  background: color-mix(in oklab, var(--surface) 88%, #fff 12%);
+}
+.mainColumn {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-width: 0;
+}

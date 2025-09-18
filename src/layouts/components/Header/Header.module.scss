@@ -1,0 +1,96 @@
+.headerWrapper {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    backdrop-filter: saturate(180%) blur(10px);
+    background: color-mix(in oklab, var(--surface) 88%, #fff 12%);
+    border-bottom: 1px solid var(--muted);
+}
+.headerInner {
+    height: 80px;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: var(--space-4);
+}
+.brandArea {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    .brandMark {
+        width: 36px;
+        height: 36px;
+        border-radius: 12px;
+        display: grid;
+        place-items: center;
+        font-weight: 800;
+        background: #1c1818;
+        color: #51e32d;
+        box-shadow: 0 6px 20px var(--ring);
+    }
+    .brandText {
+        font-weight: 700;
+        letter-spacing: 0.2px;
+        color: var(--ink);
+        font-size: 1.8rem;
+    }
+}
+.primaryNav {
+    justify-self: center;
+    display: flex;
+    gap: 20px;
+    list-style-type: none;
+    .navLink, .activeLink {
+        display: inline-block;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 1.6rem;
+        padding: 10px 12px;
+        border-radius: 10px;
+        color: var(--ink-2);
+        transition: background-color 0.18s ease, color 0.18s ease,
+            border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+    .navLink:hover {
+        background: #ccc;
+        color: var(--ink);
+    }
+    .activeLink {
+        background: #5d8852;
+        color: #fff;
+        pointer-events: none;
+    }
+}
+.actionArea {
+    justify-self: flex-end;
+    display: flex;
+    gap: 12px;
+    .primaryBtn {
+        text-decoration: none;
+        background: var(--accent);
+        color: var(--accent-ink);
+        border-radius: 999px;
+        padding: 10px 16px;
+        font-weight: 700;
+        border: 1px solid #00000014;
+        box-shadow: 0 8px 24px var(--ring);
+
+        &:hover {
+            transform: translateY(-1px);
+        }
+    }
+
+    .secondaryBtn {
+        background: var(--surface-2);
+        border: 1px solid var(--muted);
+        color: var(--ink);
+        border-radius: 999px;
+        padding: 8px 14px;
+        font-weight: 600;
+
+        &:hover {
+            background: #f3f4f6;
+        }
+    }
+}

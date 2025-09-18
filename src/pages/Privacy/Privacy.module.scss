@@ -1,0 +1,19 @@
+.contactRoot {
+    display: grid;
+    min-width: 520px;
+    gap: 14px;
+    padding: 20px;
+}
+.pageTitle {
+    font-weight: 700;
+    font-size: 28px;
+}
+.desc {
+    display: grid;
+    gap: 20px;
+}
+.desc div {
+    padding: 12px 16px;
+    border: 1px solid #201919;
+    border-radius: 10px;
+}

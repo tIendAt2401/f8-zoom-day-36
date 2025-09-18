@@ -1,0 +1,58 @@
+.sidebarRoot {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    background-color: #fff;
+}
+.contentArea {
+    padding-block: clamp(var(--space-6), 6vw, 96px);
+}
+.grid {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 20px;
+    @media (max-width: 960px) {
+        grid-template-columns: 1fr;
+    }
+}
+.sidebarColumn {
+    border: 1px solid var(--muted);
+    border-radius: var(--radius-xl);
+    background: color-mix(in oklab, var(--surface) 90%, #fff 10%);
+    padding: 16px;
+    box-shadow: 0 12px 28px var(--ring);
+}
+.brandShell {
+    min-width: 0;
+    background-color: var(--brand);
+    border-radius: var(--radius-xl);
+    padding: clamp(18px, 3.2vw, 28px);
+    position: relative;
+    &::after {
+        content: '';
+        position: absolute;
+        right: -10px;
+        bottom: -10px;
+        width: 160px;
+        height: 120px;
+        background: var(--surface);
+        border-radius: 40px;
+        filter: blur(8px);
+        opacity: 0.3;
+        pointer-events: none;
+    }
+}
+.brandInner {
+    background-color: var(--surface-2);
+    border: 1px solid #c7b9b9;
+    border-radius: var(--radius-xl);
+    padding: clamp(22px, 4vw, 48px);
+    box-shadow: 0 16px 36px var(--ring);
+    h1, h2 {
+        font-weight: 800;
+        letter-spacing: 0.2;
+    }
+    p {
+        color: var(--ink-2);
+    }
+}

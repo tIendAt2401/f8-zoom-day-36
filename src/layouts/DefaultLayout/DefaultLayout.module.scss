@@ -1,0 +1,15 @@
+.layoutRoot {
+  min-height: 100vh;       // đảm bảo layout cao ít nhất bằng viewport
+  display: flex;
+  flex-direction: column;
+}
+
+.contentArea {
+  flex: 1;                 // chiếm hết không gian còn lại, đẩy footer xuống
+  display: flex;
+  align-items: stretch;
+}
+
+.pageSlot {
+  flex: 1;                 // Outlet chiếm full
+}
